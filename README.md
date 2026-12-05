@@ -59,3 +59,11 @@ These values are demonstration thresholds only. Real network thresholds depend o
 - Add a PDF report export.
 - Compare peak-hour and off-peak performance.
 - Add a sample packet-capture analysis exercise using Wireshark.
+
+- ## Dashboard Screenshots
+
+### Dashboard Overview 1
+![Dashboard Overview 1](dashboard-overview1.png)
+
+### Dashboard Overview 2
+![Dashboard Overview 2](dashboard-overview2.png)
